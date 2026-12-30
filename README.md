@@ -1,8 +1,6 @@
 # Flaxiv
 This is Flaxiv. A malware trojan and gdi that destroys the whole computer.
 # WARNING
-I AM NOT RESPONSIBLE FOR BRICKED PC. you run it, your fault.
-
-written with c++
-
-Demonstration is in readme.md
+I AM NOT RESPONSIBLE FOR BRICKED PC.
+# WARNING FOR EPILEPSY PEOPLE!
+DO NOT INSTALL THIS AND RUN IT ON YOUR COMPUTER! IT HAS GDI AND ITS DANGEROUS TO EPILEPSY PEOPLES!
